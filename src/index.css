@@ -1,0 +1,16 @@
+/* Bengali + Latin web fonts for correct complex-script rendering.
+   Font import must come before Tailwind so @import ordering is valid. */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+html {
+  font-family: "Inter", "Noto Sans Bengali", system-ui, sans-serif;
+}
+
+/* Elements containing Bengali get the Bengali font first so conjuncts and
+   matras render correctly. */
+[lang="bn"],
+.bn {
+  font-family: "Noto Sans Bengali", "Inter", system-ui, sans-serif;
+  line-height: 1.9;
+}

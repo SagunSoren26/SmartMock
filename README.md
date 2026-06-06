@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartMock — AI-Powered Online Examination Platform
 
 A complete, single-file, browser-based AI-powered mock-exam platform built with
@@ -253,3 +254,6 @@ the current browser).
 ## License
 
 Built as a demonstration / learning platform. Use responsibly.
+=======
+# SmartMock
+>>>>>>> 33eac1d6b74276073ea4cd009c284b027564528c
